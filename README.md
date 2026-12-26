@@ -13,98 +13,77 @@
   </p>
 </div>
 
+
 ## About Me
 
-* 🎓 B.E. Computer Science and Engineering student at **The Kavery Engineering College** (2023–2027)
-* 💻 Focused on building complete web applications with **MongoDB, Express.js, React and Node.js**
-* 🚀 Currently developing **DevOrbia**, an AI-assisted workspace for software-development teams
-* 🔬 Built and deployed **CodeFlow Visualizer**, a multi-language platform for visualizing program and SQL execution step by step
-* 🌱 Strengthening my skills in JavaScript, React, backend architecture and problem solving
-* 🎨 Interested in clean interfaces, responsive design and practical user experiences
-* 🤝 Open to internships, full-stack opportunities and meaningful collaborations
-
-## Technology Stack
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <strong>Languages</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=js,python" alt="JavaScript and Python" />
-    </td>
-    <td align="center" width="50%">
-      <strong>Frontend</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=html,css,react" alt="HTML5, CSS3 and React" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <strong>Backend</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express.js" />
-    </td>
-    <td align="center" width="50%">
-      <strong>Databases</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB and MySQL" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <strong>Tools</strong><br /><br />
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Git, GitHub, VS Code, Postman and Figma" />
-    </td>
-    <td align="center" width="50%">
-      <strong>Deployment</strong><br /><br />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-      <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render" />
-    </td>
-  </tr>
-</table>
+- 🎓 B.E. Computer Science and Engineering student at **The Kavery Engineering College** (2023–2027).
+- 💻 Interested in full-stack development and building practical software applications.
+- 🚀 Developed **DevOrbia**, a MERN-based software development organization management platform.
+- 🔬 Working on **CodeFlow Visualizer**, an AI-powered framework for intelligent software vulnerability detection and data-flow tracking.
+- 🌱 Continuously strengthening my programming, web development, database and problem-solving skills.
+- 🎨 Interested in clean interfaces, responsive design and practical user experiences.
+- 🤝 Open to internships, entry-level opportunities and meaningful collaborations.
 
 ## Current Projects
 
 ### DevOrbia
 
-An AI-assisted workspace for software-development teams, built as a JavaScript MERN monorepo. DevOrbia is designed to bring project management, collaboration and AI-assisted development workflows into a unified workspace.
+**MERN-Based Software Development Organization Management Platform**
 
-`React` `Vite` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Zustand`
+DevOrbia is a full-stack platform designed to streamline software development organization management. It brings employee, department, team, project, task, workload and leave management into a unified system.
+
+**Key Modules**
+- Employee, department and team management
+- Project and task management
+- Employee workload monitoring
+- Skill-based task assignment
+- Leave management
+- Project progress and delay-risk monitoring
+- Role-based access control
+
+**Technology Stack**
+
+`React` `Vite` `Zustand` `Node.js` `Express.js` `MongoDB` `Mongoose` `Zod` `JWT`
 
 <a href="https://github.com/meganathank-dev/devorbia">
   <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View DevOrbia repository" />
 </a>
-<img src="https://img.shields.io/badge/Status-In_Development-F59E0B?style=for-the-badge" alt="Status: In development" />
+<img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Status: Completed" />
 
 ---
 
 ### CodeFlow Visualizer
 
-> **Run It. Trace It. See It. Understand It.**
+**Design and Development of an AI-Powered Framework for Intelligent Software Vulnerability Detection and Data-Flow Tracking**
 
-An interactive multi-language platform that helps users understand how programs and SQL queries execute through verified, step-by-step traces and visualizations.
+CodeFlow Visualizer focuses on intelligent software security analysis, aiming to identify potential vulnerabilities and track data flow through program code. It combines vulnerability analysis with visual representations to help developers better understand potential security issues and code execution paths.
 
-#### Supported Languages
+**Research Focus**
+- Intelligent software vulnerability detection
+- Static code analysis
+- Data-flow tracking
+- Program analysis and visualization
+- AI-assisted security analysis
 
-`JavaScript` `Python` `Java` `SQL`
+**Initial Development Language**
 
-#### Main Technology
+`Python`
 
-`React` `JavaScript` `Vite` `Node.js` `Express.js` `MongoDB` `Docker` `pnpm Workspace`
-
-<a href="https://codeflow-visualizer-zeta.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Open CodeFlow Visualizer" />
-</a>
 <a href="https://github.com/meganathank-dev/codeflow-visualizer">
   <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View CodeFlow Visualizer repository" />
 </a>
-<img src="https://img.shields.io/badge/Status-Live-22C55E?style=for-the-badge" alt="Status: Live" />
+
+---
 
 ## Featured Projects
 
-| Project                   | What it demonstrates                                                                                                        | Links                                                                                                                         |
-| ------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| **CodeFlow Visualizer**   | Multi-language execution visualization using standardized traces and state reconstruction                                  | [Live](https://codeflow-visualizer-zeta.vercel.app/) · [Repository](https://github.com/meganathank-dev/codeflow-visualizer)    |
-| **DevOrbia**              | AI-assisted software-development workspace built as a JavaScript MERN monorepo                                              | [Repository](https://github.com/meganathank-dev/devorbia)                                                                     |
-| **College Result Portal** | Full-stack result-management system with role-based access, mark workflows, GPA/CGPA processing and PDF export              | [Live](https://college-result-portal-bay.vercel.app) · [Repository](https://github.com/meganathank-dev/college-result-portal) |
-| **Personal Portfolio**    | Responsive portfolio presenting projects, experience and technical skills                                                   | [Live](https://meganathank.vercel.app) · [Repository](https://github.com/meganathank-dev/portfolio)                           |
-| **Rosewood Brew Café**    | Responsive café landing page with a clean, brand-focused user interface                                                     | [Live](https://rosewood-brew-boutique-cafe.vercel.app) · [Repository](https://github.com/meganathank-dev/rosewood-brew-boutique-cafe) |
+| Project | Description | Links |
+|---|---|---|
+| **DevOrbia** | MERN-based organization management platform featuring employee, project, task, workload and leave management. | [Repository](https://github.com/meganathank-dev/devorbia) |
+| **CodeFlow Visualizer** | AI-powered software vulnerability detection and data-flow tracking framework. | [Repository](https://github.com/meganathank-dev/codeflow-visualizer) |
+| **College Result Portal** | Full-stack academic result-management system with role-based access, result processing, GPA/CGPA calculations and PDF export. | [Live](https://college-result-portal-bay.vercel.app) · [Repository](https://github.com/meganathank-dev/college-result-portal) |
+| **Personal Portfolio** | Responsive personal portfolio showcasing projects, experience and technical skills. | [Live](https://meganathank.vercel.app) · [Repository](https://github.com/meganathank-dev/portfolio) |
+| **Rosewood Brew Café** | Responsive café landing page with a clean, brand-focused user interface. | [Live](https://rosewood-brew-boutique-cafe.vercel.app) · [Repository](https://github.com/meganathank-dev/rosewood-brew-boutique-cafe) |
 
 ## Experience Highlights
 
